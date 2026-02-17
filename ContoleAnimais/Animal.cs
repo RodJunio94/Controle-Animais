@@ -1,29 +1,13 @@
-namespace ContoleAnimais;
 
+namespace ContoleAnimais;
 public class Animal
 {
-    private string nome;
-    public string Nome
-    {
-        get { return nome; }
-        set { nome = value.ToUpper(); }
-    }
+    public string Nome { get; set; }
+    public string Especie { get; set; }
 
-    private string especie;
-    public string Especie
+    public Animal(string nome, string especie)
     {
-        get { return especie; }
-        set { especie = value.ToUpper(); }
-    }
-
-    public void AdicionarAnimal(string nome, string especie)
-    {
-        this.nome = nome;
-        this.especie = especie;
-    }
-
-    public void ExibirAnimais()
-    {
-        Console.WriteLine($"Nome: {nome}, Espécie: {especie}");
+        Nome = nome.Trim().ToUpper();
+        Especie = especie.Trim().ToUpper();
     }
 }
